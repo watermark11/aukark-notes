@@ -3,6 +3,7 @@ layout: post
 title: "A staging-and-handover checklist for a Gurugram WordPress build"
 author: Lokendra Singh, Founder at Aukark
 date: 2026-12-04 14:00:00 +0530
+description: "A practical staging review and handover checklist for business owners in Gurugram receiving a new WordPress site: content, functions, go-live checks and ownership."
 ---
 
 By Lokendra Singh, Founder at Aukark
